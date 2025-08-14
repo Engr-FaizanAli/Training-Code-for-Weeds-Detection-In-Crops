@@ -1,0 +1,12 @@
+torch
+torchvision
+torchmetrics
+mealpy
+albumentations
+opencv-python
+scikit-image
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
